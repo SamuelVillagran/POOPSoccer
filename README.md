@@ -3,7 +3,7 @@
 # ⚽ POOPSoccer (DOPOSoccer)
 ### *El Head Soccer Académico — Fútbol Arcade 2D, Poderes Únicos y Progresión en SQLite*
 
-<img src="POOPSoccer/resources/menu/main.jpg" width="760" alt="Pantalla principal de POOPSoccer"/>
+<img src="POOPSoccer/src/main/resources/menu/main.jpg" width="760" alt="Pantalla principal de POOPSoccer"/>
 
 <p>
   <img src="https://img.shields.io/badge/Java-21%2B-FF7800?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21+"/>
@@ -59,7 +59,7 @@
 | 💾 **Persistencia dual** | Progreso e historial (`Puntos`, `PJ`, `G`) en SQLite (`data/database/poopsoccer.db`) y partidas portables en `.dat` (`data/saves/`). |
 
 <div align="center">
-  <img src="POOPSoccer/resources/map/1.jpg" width="640" alt="Escenario del estadio en POOPSoccer"/>
+  <img src="POOPSoccer/src/main/resources/map/1.jpg" width="640" alt="Escenario del estadio en POOPSoccer"/>
   <br/>
   <sub><em>Estadio oficial de POOPSoccer (cancha lógica 800×600 escalable en 3 resoluciones a 60 FPS).</em></sub>
 </div>
@@ -85,11 +85,11 @@ La barra de poder se llena en **`10` segundos** (y recibe un impulso instantáne
 
 | Sprite | País | Tiro de Poder | Comportamiento del Disparo | Efecto al Rival | Duración | Daño (`DañoTiro`) |
 | :---: | :--- | :--- | :--- | :--- | :---: | :---: |
-| <img src="POOPSoccer/resources/player/coreadelsur1.png" width="48" alt="Corea del Sur"/> | 🇰🇷 **Corea del Sur** | ![BlueAura](https://img.shields.io/badge/BlueAura-Aura%20Azul-0284C7?style=flat-square) | Disparo recto y horizontal a máxima velocidad (`16 px/frame`), sin caída por gravedad. | `Push` — Empuja al rival hacia su propio arco. | `1.5 s` | **40** |
-| <img src="POOPSoccer/resources/player/camerun1.png" width="48" alt="Camerún"/> | 🇨🇲 **Camerún** | ![Lightning](https://img.shields.io/badge/Lightning-Rayo-EAB308?style=flat-square) | Disparo recto eléctrico que ignora la gravedad. | `Electrocuted` — Impide saltar y reduce velocidad al `50%`. | `3.0 s` | **60** |
-| <img src="POOPSoccer/resources/player/nigeria1.png" width="48" alt="Nigeria"/> | 🇳🇬 **Nigeria** | ![Tornado](https://img.shields.io/badge/Tornado-Remolino-16A34A?style=flat-square) | Remolino rasante con efecto visual animado (`tornado.gif`) que rebota rápido contra el césped. | `Unconscious` — Lanza al rival al aire e impide moverse, saltar o patear. | `3.0 s` | **40** |
-| <img src="POOPSoccer/resources/player/estadosunidos1.png" width="48" alt="Estados Unidos"/> | 🇺🇸 **Estados Unidos** | ![Illusion](https://img.shields.io/badge/Illusion-Ilusi%C3%B3n-9333EA?style=flat-square) | Divide el balón en **`8` balones idénticos** (`1` real + `7` señuelos visibles para ambos). | `Confusion` — Confunde al rival sobre cuál es el balón real. | `2.5 s` | **30** |
-| <img src="POOPSoccer/resources/player/colombia1.png" width="48" alt="Colombia"/> | 🇨🇴 **Colombia** *(extra)* | ![Illusion](https://img.shields.io/badge/Illusion-Ilusi%C3%B3n-9333EA?style=flat-square) | Selección adicional habilitada en el selector con el tiro de poder `Illusion`. | `Confusion` — Mismo efecto de múltiples balones. | `2.5 s` | **30** |
+| <img src="POOPSoccer/src/main/resources/player/coreadelsur1.png" width="48" alt="Corea del Sur"/> | 🇰🇷 **Corea del Sur** | ![BlueAura](https://img.shields.io/badge/BlueAura-Aura%20Azul-0284C7?style=flat-square) | Disparo recto y horizontal a máxima velocidad (`16 px/frame`), sin caída por gravedad. | `Push` — Empuja al rival hacia su propio arco. | `1.5 s` | **40** |
+| <img src="POOPSoccer/src/main/resources/player/camerun1.png" width="48" alt="Camerún"/> | 🇨🇲 **Camerún** | ![Lightning](https://img.shields.io/badge/Lightning-Rayo-EAB308?style=flat-square) | Disparo recto eléctrico que ignora la gravedad. | `Electrocuted` — Impide saltar y reduce velocidad al `50%`. | `3.0 s` | **60** |
+| <img src="POOPSoccer/src/main/resources/player/nigeria1.png" width="48" alt="Nigeria"/> | 🇳🇬 **Nigeria** | ![Tornado](https://img.shields.io/badge/Tornado-Remolino-16A34A?style=flat-square) | Remolino rasante con efecto visual animado (`tornado.gif`) que rebota rápido contra el césped. | `Unconscious` — Lanza al rival al aire e impide moverse, saltar o patear. | `3.0 s` | **40** |
+| <img src="POOPSoccer/src/main/resources/player/estadosunidos1.png" width="48" alt="Estados Unidos"/> | 🇺🇸 **Estados Unidos** | ![Illusion](https://img.shields.io/badge/Illusion-Ilusi%C3%B3n-9333EA?style=flat-square) | Divide el balón en **`8` balones idénticos** (`1` real + `7` señuelos visibles para ambos). | `Confusion` — Confunde al rival sobre cuál es el balón real. | `2.5 s` | **30** |
+| <img src="POOPSoccer/src/main/resources/player/colombia1.png" width="48" alt="Colombia"/> | 🇨🇴 **Colombia** *(extra)* | ![Illusion](https://img.shields.io/badge/Illusion-Ilusi%C3%B3n-9333EA?style=flat-square) | Selección adicional habilitada en el selector con el tiro de poder `Illusion`. | `Confusion` — Mismo efecto de múltiples balones. | `2.5 s` | **30** |
 
 > [!TIP]
 > **Reglas clave de poder:**
@@ -146,12 +146,14 @@ POOPSoccer/
     │   ├── Jugar_POOPSoccer.bat   # Lanzador directo en Windows (Java 21+)
     │   ├── POOPSoccer.jar         # Ejecutable empaquetado
     │   └── sqlite-jdbc-3.54.1.0.jar
-    ├── resources/                 # Sprites por país, balón, arcos, estadio, menús y audio WAV
     └── src/
-        ├── presentation/          # Swing UI, GamePanel (60 FPS), InfoPanel, PlayerConfig, PauseDialog, MatchSummaryDialog
-        ├── domain/                # Fachada POOPSoccer, Player, Ball, Power/Effect, Machine, ProfileManager, Log
-        ├── persistence/           # SQLitePlayerDatabase (registrado vía SPI en META-INF/services)
-        └── test/                  # Pruebas unitarias JUnit 5 (POOPSoccerTest.java)
+        ├── main/
+        │   ├── java/
+        │   │   ├── presentation/  # Swing UI, GamePanel (60 FPS), InfoPanel, PlayerConfig, PauseDialog, MatchSummaryDialog
+        │   │   ├── domain/        # Fachada POOPSoccer, Player, Ball, Power/Effect, Machine, ProfileManager, Log
+        │   │   └── persistence/   # SQLitePlayerDatabase (registrado vía SPI en META-INF/services)
+        │   └── resources/         # Sprites por país, balón, arcos, estadio, menús y audio WAV
+        └── test/java/test/        # Pruebas unitarias JUnit 5 (POOPSoccerTest.java)
 ```
 
 </details>
@@ -328,8 +330,8 @@ Los efectos de sonido empleados (`kick.wav` y `kickBall.wav`) son los siguientes
 
 ### 🎨 Imágenes y recursos gráficos
 
-- **Sprites de los jugadores (`POOPSoccer/resources/player/`):** Las imágenes de los personajes por país fueron **generadas con IA por Antigravity (IA)**.
-- **Escenario del estadio (`POOPSoccer/resources/map/1.jpg`) y arte original:** La imagen del escenario fue encontrada y tomada del videojuego original **Head Soccer** desarrollado por **D&D Dream Corp.** (cuyo logo y banners promocionales aparecen en las vallas del estadio).
+- **Sprites de los jugadores (`POOPSoccer/src/main/resources/player/`):** Las imágenes de los personajes por país fueron **generadas con IA por Antigravity (IA)**.
+- **Escenario del estadio (`POOPSoccer/src/main/resources/map/1.jpg`) y arte original:** La imagen del escenario fue encontrada y tomada del videojuego original **Head Soccer** desarrollado por **D&D Dream Corp.** (cuyo logo y banners promocionales aparecen en las vallas del estadio).
   - **D&D Dream Corp.** (2012). *Head Soccer* [Videojuego móvil; escenario original del estadio y material gráfico de referencia]. https://dnddream.com/dnddream_web/app_game_06.htm *(Sitio oficial: https://www.dnddream.com)*
 
 ### 📚 Referencias del juego original, documentación y bibliografía
