@@ -187,7 +187,7 @@ Cada requisito funcional de la especificación del proyecto (`Docs/!DOPO-FIN-202
 
 ### Prólogo: La serie silenciosa en el canal de Samuel
 
-Todo empezó un viernes por la noche cuando **Samuel** decidió lanzar en su canal de YouTube una serie especial tipo *no-commentary* (puro *gameplay* en silencio, sin micrófonos y dejando que solo suenen las patadas y la música arcade del juego) para probar una joya académica en Java: la versión universitaria de *Head Soccer* para PC llamada **POOPSoccer** —aunque su primo **Juan** siguió bautizándolo mentalmente como *"Pop Soccer"* desde el primer minuto—.
+Todo empezó un viernes por la noche cuando **Samuel** decidió lanzar en su canal de YouTube una serie especial tipo *no-commentary* (puro *gameplay* en silencio, sin micrófonos y dejando que solo suenen las patadas y la música arcade del juego) para probar una joya académica en Java: la versión universitaria de *Head Soccer* para PC llamada **POOPSoccer** —aunque su primo **Juan** siguió bautizándolo mentalmente como *"Poop Soccer"* desde el primer minuto—.
 
 Para que la prueba fuera justa y cubriera cada rincón del sistema, organizaron la grabación en silencio por etapas:
 1. **Primero, cada uno por su cuenta contra la máquina:** En el **Acto I**, **Samuel** graba en solitario explorando los menús, las validaciones de error, las resoluciones, el modo espectador de robots y sus primeros partidos contra la CPU. Luego, en los **Actos II y III**, **Juan** graba su propia sesión individual en silencio contra la máquina para poner a prueba los poderes más caóticos, el aturdimiento por golpes, la pausa, el sistema de mejoras y el guardado de partidas.
