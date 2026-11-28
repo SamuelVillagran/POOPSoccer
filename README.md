@@ -236,7 +236,7 @@ Apenas toma el relevo, Juan decide que los tiros rectos son demasiado aburridos 
 5. En pleno partido presiona **`Esc`** para abrir **`JUEGO EN PAUSA`**, muestra el marcador congelado y prueba las opciones `Continuar`, `Reiniciar` y finalmente `Volver al menú` (`RF-08`).
 
 **Video 2:**
-https://youtu.be/_ZpbhObUvzQ
+https://www.youtube.com/watch?v=JUgdawyAs08
 
 ---
 
